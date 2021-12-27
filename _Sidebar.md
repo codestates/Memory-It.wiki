@@ -6,7 +6,7 @@
 
 :clipboard:기획
   + [Requirements](https://github.com/codestates/im34project10/wiki/Requirements)
-  + [DB schema]()
+  + [DB schema](https://github.com/codestates/im34project10/wiki/DB-Schema)
   + [Wireframe]()
   + [Prototype]()
   + [Final App View]()
