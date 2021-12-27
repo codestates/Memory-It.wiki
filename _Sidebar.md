@@ -13,6 +13,6 @@
   + [UserFlow](https://github.com/codestates/im34project10/wiki/User-Flow)
   + [API](https://github.com/codestates/im34project10/wiki/API-Documents)
 
-:wrench:[기술 레퍼런스]()
+:wrench:[기술 레퍼런스](https://github.com/codestates/im34project10/wiki/References)
 
 :computer:[Architecture]()
