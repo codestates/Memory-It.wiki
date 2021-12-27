@@ -1,7 +1,7 @@
 :house:[홈](https://github.com/codestates/im34project10/wiki)
 
 :two_men_holding_hands:팀
-  + [WorkLog]()
+  + [WorkLog](https://github.com/codestates/im34project10/wiki/Work-Log)
   + [Team Rule]()
 
 :clipboard:기획
