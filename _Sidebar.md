@@ -9,7 +9,7 @@
   + [DB schema](https://github.com/codestates/im34project10/wiki/DB-Schema)
   + [Wireframe](https://github.com/codestates/im34project10/wiki/Wire-Frame)
   + [Prototype](https://github.com/codestates/im34project10/wiki/Prototype)
-  + [Final App View]()
+  + [Final App View](https://github.com/codestates/im34project10/wiki/Final-App-View)
   + [UserFlow]()
   + [API]()
 
