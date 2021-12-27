@@ -5,7 +5,7 @@
   + [Team Rule](https://github.com/codestates/im34project10/wiki/Team-Rule)
 
 :clipboard:기획
-  + [Requirements]()
+  + [Requirements](https://github.com/codestates/im34project10/wiki/Requirements)
   + [DB schema]()
   + [Wireframe]()
   + [Prototype]()
