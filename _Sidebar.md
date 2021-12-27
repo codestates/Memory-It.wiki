@@ -1,4 +1,4 @@
-:house:[홈]()
+:house:[홈](https://github.com/codestates/im34project10/wiki)
 
 :two_men_holding_hands:팀
   + [WorkLog]()
