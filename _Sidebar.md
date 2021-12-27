@@ -15,4 +15,4 @@
 
 :wrench:[기술 레퍼런스](https://github.com/codestates/im34project10/wiki/References)
 
-:computer:[Architecture]()
+:computer:[Architecture](https://github.com/codestates/im34project10/wiki/Architecture)
