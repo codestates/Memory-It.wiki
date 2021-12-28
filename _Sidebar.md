@@ -5,7 +5,7 @@
   + [Team Rule](https://github.com/codestates/im34project10/wiki/Team-Rule)
 
 :clipboard:기획
-  + [Requirements](https://github.com/codestates/im34project10/wiki/Requirements)
+  + [Requirements](https://github.com/codestates/Memory-It/wiki/Requirements)
   + [DB schema](https://github.com/codestates/im34project10/wiki/DB-Schema)
   + [Wireframe](https://github.com/codestates/im34project10/wiki/Wire-Frame)
   + [Prototype](https://github.com/codestates/im34project10/wiki/Prototype)
