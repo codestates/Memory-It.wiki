@@ -1,1 +1,1 @@
-Architecture
+![](https://cdn.discordapp.com/attachments/924936549395750985/925871286360633444/memory-it_blueprint_4.png)Architecture
