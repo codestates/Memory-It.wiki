@@ -11,7 +11,7 @@
   + [Prototype](https://github.com/codestates/im34project10/wiki/Prototype)
   + [Final App View](https://github.com/codestates/im34project10/wiki/Final-App-View)
   + [UserFlow](https://github.com/codestates/im34project10/wiki/User-Flow)
-  + [API](https://github.com/codestates/im34project10/wiki/API-Documents)
+  + [API](https://undefined-88.gitbook.io/inside-out-api-docs/)
 
 :wrench:[기술 레퍼런스](https://github.com/codestates/im34project10/wiki/References)
 
