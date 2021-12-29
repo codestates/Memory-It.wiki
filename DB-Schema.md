@@ -1,1 +1,1 @@
-DB Schema
+![](https://cdn.discordapp.com/attachments/924936549395750985/925607081074122794/memory-it.png)
