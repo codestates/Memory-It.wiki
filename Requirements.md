@@ -53,4 +53,4 @@
 
 ---
 
-![](https://cdn.discordapp.com/attachments/924939603318808608/926016031875559514/memory-it_-_1_1.jpg)
+![](https://cdn.discordapp.com/attachments/924939603318808608/926016675705401424/2021-12-30_4.39.10.png)
