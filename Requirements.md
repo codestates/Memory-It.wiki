@@ -51,5 +51,6 @@
       sns에서 업로드 했던 사진 가져오기
       > 사진 여러개 선택해서 감정 색상 추가하기
 
+---
 
-[google spread sheet](https://docs.google.com/spreadsheets/d/1ja5Hrq6NrXxeZ9FCVxP6oQWZotwUVZngJu4THe1DWvs/edit?usp=sharing)
+![](https://cdn.discordapp.com/attachments/924939603318808608/926016031875559514/memory-it_-_1_1.jpg)
