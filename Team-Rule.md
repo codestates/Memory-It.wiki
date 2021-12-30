@@ -177,10 +177,10 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 ```
 ---
 ## 파일 & 변수 이름 camelCase
-ex) variableName
+variableName
 ---
 ## 생성자 이름 PascalCase
-ex) ConstructorName
+ConstructorName
 ---
 ## node & npm 버전 통일
 Node 17.3.0
