@@ -17,4 +17,4 @@
 
 :computer:[Architecture](https://github.com/codestates/Memory-It/wiki/Architecture)
 
-[site map]()
+[site map](https://github.com/codestates/Memory-It/wiki/site-map)
