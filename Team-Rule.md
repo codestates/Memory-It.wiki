@@ -105,6 +105,10 @@ var x=2
 var message = 'hello, '+name+'!'
 ```
 
++ 파일 & 변수 이름은 camelCase로 통일합니다.
+
++ 생성자 이름은 PascalCase로 통일합니다.
+
 + 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
 
 ---
@@ -175,14 +179,7 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - 그룹: `client`, `server`
 - 긴급도: `High`, `Middle`, `Low`
 ```
----
-## 파일 & 변수 이름 camelCase
-variableName
----
-## 생성자 이름 PascalCase
-ConstructorName
----
-## node & npm 버전 통일
-Node 17.3.0
 
+## node & npm 버전 통일
+Node 17.3.0   
 NPM v8.1.-
