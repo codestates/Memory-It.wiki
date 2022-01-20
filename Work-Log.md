@@ -1,6 +1,25 @@
 # 팀원으로서 어떤 역할을 했나요? 토글을 클릭해주세요.
 
 <div >
+<span>최재하</span><br>
+<span>position: Full-Stack </span><br>
+</div>
+
+stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black) ![react](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black) ![react-router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=ReactRouter&logoColor=black) ![create-react-app](https://img.shields.io/badge/Create%20React%20App-09D3AC?style=flat-square&logo=CreateReactApp&logoColor=black) ![axios](https://img.shields.io/badge/Axios-512ad0?style=flat-square&logo=axios&logoColor=black) ![redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=black) ![styled-components](https://img.shields.io/badge/styledcomponents-DB7093?style=flat-square&logo=styled-components&logoColor=black) ![node-js](https://img.shields.io/badge/Node%20Js-339933?style=flat-square&logo=Node.Js&logoColor=black) ![jwt](https://img.shields.io/badge/JWT-FFB3C7?style=flat-square&logo=JSONWebTokens&logoColor=black) ![express](https://img.shields.io/badge/Express-EEEEEE?style=flat-square&logo=Express&logoColor=black) ![aws](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=FF9900)
+
+
+<details>
+<summary>Contributions</summary>
+<div markdown=1>
+...
+</div>
+</details>
+
+
+##
+
+
+<div >
 <span>서정원</span><br>
 <span>position: Front-End</span><br>
 </div>
@@ -34,23 +53,6 @@ stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&lo
 
 ##
 
-<div >
-<span>최재하</span><br>
-<span>position: Full-Stack </span><br>
-</div>
-
-stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black) ![react](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black) ![react-router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=ReactRouter&logoColor=black) ![create-react-app](https://img.shields.io/badge/Create%20React%20App-09D3AC?style=flat-square&logo=CreateReactApp&logoColor=black) ![axios](https://img.shields.io/badge/Axios-512ad0?style=flat-square&logo=axios&logoColor=black) ![redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=black) ![styled-components](https://img.shields.io/badge/styledcomponents-DB7093?style=flat-square&logo=styled-components&logoColor=black) ![node-js](https://img.shields.io/badge/Node%20Js-339933?style=flat-square&logo=Node.Js&logoColor=black) ![jwt](https://img.shields.io/badge/JWT-FFB3C7?style=flat-square&logo=JSONWebTokens&logoColor=black) ![express](https://img.shields.io/badge/Express-EEEEEE?style=flat-square&logo=Express&logoColor=black) ![aws](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=FF9900)
-
-
-<details>
-<summary>Contributions</summary>
-<div markdown=1>
-...
-</div>
-</details>
-
-
-##
 
 <div >
 <span>정대희</span><br>
