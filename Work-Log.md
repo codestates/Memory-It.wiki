@@ -2,7 +2,7 @@
 
 <div >
 <span>최재하</span><br>
-<span>position: Full-Stack </span><br>
+<span>position: Full-Stack(BackEnd -> FrontEnd) </span><br>
 </div>
 
 stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black) ![react](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black) ![react-router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=ReactRouter&logoColor=black) ![create-react-app](https://img.shields.io/badge/Create%20React%20App-09D3AC?style=flat-square&logo=CreateReactApp&logoColor=black) ![axios](https://img.shields.io/badge/Axios-512ad0?style=flat-square&logo=axios&logoColor=black) ![redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=black) ![styled-components](https://img.shields.io/badge/styledcomponents-DB7093?style=flat-square&logo=styled-components&logoColor=black) ![node-js](https://img.shields.io/badge/Node%20Js-339933?style=flat-square&logo=Node.Js&logoColor=black) ![jwt](https://img.shields.io/badge/JWT-FFB3C7?style=flat-square&logo=JSONWebTokens&logoColor=black) ![express](https://img.shields.io/badge/Express-EEEEEE?style=flat-square&logo=Express&logoColor=black) ![aws](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=FF9900)
@@ -11,7 +11,12 @@ stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&lo
 <details>
 <summary>Contributions</summary>
 <div markdown=1>
-...
+BackEnd: DB스키마제작, API제작, Express를 이용해 유저, 게시물관련 라우팅과 응답 구현, 자체 회원가입 로그인 구현과 jwt토큰 발급, multer를 이용한 이미지파일 저장
+FrontEnd: 사이드바 라우팅, 다이어리로 보기, 월별,감정별 필터링, 게시물 상세 보기, 개인정보수정, contect us 제작 
+          카카오맵 API, 게시물 작성, 로그인 회원가입 시 쿠키 전달 기초 소스코드 제작
+UI: 사이드바, 월선택 감정선택 버튼, 게시글 작성, 상세보기, 반응형, 모바일 네비게이터 제작
+DevOps: S3, CloudFront, EC2, ELB, Route53 을 이용한 HTTPS 도메인 제작 배포
+
 </div>
 </details>
 
