@@ -12,9 +12,14 @@ stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&lo
 <summary>Contributions</summary>
 <div markdown=1>
 BackEnd: DB스키마제작, API제작, Express를 이용해 유저, 게시물관련 라우팅과 응답 구현, 자체 회원가입 로그인 구현과 jwt토큰 발급, multer를 이용한 이미지파일 저장
-FrontEnd: 사이드바 라우팅, 다이어리로 보기, 월별,감정별 필터링, 게시물 상세 보기, 개인정보수정, contect us 제작 
-          카카오맵 API, 게시물 작성, 로그인 회원가입 시 쿠키 전달 기초 소스코드 제작
+<br>
+<br>
+FrontEnd: 사이드바 라우팅, 다이어리로 보기, 월별,감정별 필터링, 게시물 상세 보기, 개인정보수정, contect us 제작, 카카오맵 API, 게시물 작성, 로그인 회원가입 시 쿠키 전달 기초 소스코드 제작
+<br>
+<br>
 UI: 사이드바, 월선택 감정선택 버튼, 게시글 작성, 상세보기, 반응형, 모바일 네비게이터 제작
+<br>
+<br>
 DevOps: S3, CloudFront, EC2, ELB, Route53 을 이용한 HTTPS 도메인 제작 배포
 
 </div>
