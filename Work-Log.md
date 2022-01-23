@@ -21,6 +21,9 @@ UI: 사이드바, 월선택 감정선택 버튼, 게시글 작성, 상세보기,
 <br>
 <br>
 DevOps: S3, CloudFront, EC2, ELB, Route53 을 이용한 HTTPS 도메인 제작 배포
+<br>
+<br>
+Communication: READEME, Wiki, Notion문서, PPT 제작
 
 </div>
 </details>
