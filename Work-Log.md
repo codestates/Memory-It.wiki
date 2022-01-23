@@ -59,7 +59,17 @@ stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&lo
 <details>
 <summary>Contributions</summary>
 <div markdown=1>
-...
+
+- AOS 라이브러리 사용하여 랜딩페이지 작성 및 반응형 적용
+
+- 로그인/회원가입/에러페이지 작성 및 반응형 적용
+
+- 게시물 작성 Rightbar 작성 및 반응형 적용
+
+- EXIF 라이브러리 사용하여 게시물 작성 부분 현재위치 가져오기 작성
+
+- 폰트 설정 및 적용
+
 </div>
 </details>
 
