@@ -39,7 +39,7 @@ stack: ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&lo
 <details>
 <summary>Contributions</summary>
 <div markdown=1>
-...
+FrontEnd: 기본 페이지 프레임 완성, Redux 세팅 담당, SideBar 기본 골격 완성, Rightbar 상태 변경 골격 완성, 메인 섹션부분 담당, 카카오맵 API를 이용한 지도로 보기 기능 완성
 </div>
 </details>
 
