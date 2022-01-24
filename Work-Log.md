@@ -87,9 +87,19 @@ stack: ![node-js](https://img.shields.io/badge/Node%20Js-339933?style=flat-squar
 <details>
 <summary>Contributions</summary>
 <div markdown=1>
-...
+BackEnd: DB스키마제작, API제작, Typeorm 사용 mysql 데이터베이스 제작 및 seeding 구현, Express를 이용해 게시물관련 라우팅과 응답 구현 및 수정, 회원가입 관련 Bcrypt 구현, Oauth 2.0 관련 sns login 라우팅과 응답 구현
+<br>
+<br>
+FrontEnd: 소셜로그인 라우팅, 게시물 생성, 개인정보수정, 랜딩 페이지 향상,
+카카오맵 API, 게시물 작성, 세부 CRUD api 요청 및 응답 구현 및 수정
+<br>
+<br>
+DevOps: RDS 구축과 연결, S3, CloudFront, EC2, ELB, Route53 을 이용한 HTTPS 도메인 배포
+<br>
+<br>
+Communication: cloudcreaft 이용 wik용 Architecture 제작
+
 </div>
 </details>
-
 
 ##
